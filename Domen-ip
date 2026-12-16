@@ -16,6 +16,14 @@ cdn.sky-games.com
 thatgamecompany.helpshift.com
 helpshift.com
 thaskygamecompany.com
+161.153.0.0/16
+144.24.0.0/16
+129.144.0.0/12
+44.224.0.0/11
+137.131.0.0/16
+132.226.0.0/16
+141.148.0.0/16
+
 # ========== Jdownloader 2==========
 *.appwork.org
 my.jdownloader.org
